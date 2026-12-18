@@ -13,6 +13,12 @@ const md = join(root, "The Accidental CTO.md");
 if (need(md)) {
   mkdirSync(join(web, "content"), { recursive: true });
   cpSync(md, join(web, "content", "book.md"));
+} else if (!existsSync(join(web, "content", "book.md"))) {
+  console.error(
+    `[sync] The manuscript is required to build the reader. Put "The Accidental CTO.md" next to web/.` +
+      ` On Vercel, keep "Include files outside the Root Directory" enabled.`,
+  );
+  process.exit(1);
 }
 for (const dir of ["figures", "images"]) {
   const src = join(root, dir);
