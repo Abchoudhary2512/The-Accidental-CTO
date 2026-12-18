@@ -44,3 +44,17 @@ Whether you’re a **software engineer**, **architect**, or **startup founder**,
 If you’ve ever wondered *how real companies actually scale* — not in theory, but in practice — this is my candid, first-hand story.
 
 And maybe, just maybe, you’ll find a bit of yourself in *The Accidental CTO*.
+
+---
+
+### Read it as a book
+
+The `web/` folder is an interactive flip-book edition built with Next.js and React: drag pages across the spine with your mouse or finger, switch between light, sepia and dark paper, search, bookmark, and pick up where you left off.
+
+```bash
+cd web
+npm install
+npm run dev   # http://localhost:3000
+```
+
+See [`web/README.md`](web/README.md) for features, shortcuts and static hosting.
